@@ -104,13 +104,26 @@ brew install ollama
 Pour qu’Open WebUI puisse le joindre, Ollama doit écouter sur une adresse accessible depuis le conteneur, et pas seulement sur l’interface locale du MacBook. Dans ma configuration, les variables à adapter sont les suivantes :
 
 ```dotenv
-OLLAMA_HOST=0.0.0.0
+OLLAMA_HOST=0.0.0.0:11434
 OLLAMA_ORIGINS=https://openwebui.example.invalid
+OLLAMA_FLASH_ATTENTION=1
+OLLAMA_KV_CACHE_TYPE=q4_0
+OLLAMA_KEEP_ALIVE=5m
+OLLAMA_NUM_PARALLEL=6
+OLLAMA_MAX_LOADED_MODELS=4
 ```
 
 `0.0.0.0` expose le service sur toutes les interfaces réseau du MacBook : préfère une adresse spécifique si possible et filtre les accès réseau. `OLLAMA_ORIGINS` concerne les origines autorisées pour les requêtes des navigateurs. Ce n’est ni une authentification ni un pare-feu, et cela ne protège pas l’API contre les clients réseau.
 
-Le chargement des variables dépend de la manière dont le service Ollama est lancé. La présence d’un fichier `~/.homebrew/services/ollama.env` ne garantit pas que Homebrew le charge : ce point reste à vérifier pour la version et le service utilisés. Vérifie la méthode propre à ton installation, redémarre le service, puis contrôle son adresse d’écoute avant de continuer. Assure-toi également qu’un modèle est disponible dans Ollama.
+Ces variables ne sont prises en compte que si elles sont transmises au processus Ollama. Dans mon cas, je démarre le service avec Homebrew :
+
+```bash
+brew services start ollama
+```
+
+Sur macOS, Homebrew Services s’appuie sur `launchd` pour gérer le service. Le nom et l’emplacement du fichier plist dépendent de l’installation ; évite de modifier directement un fichier généré sans vérifier comment Homebrew le gère. De même, la présence de `~/.homebrew/services/ollama.env` ne garantit pas que le service charge ce fichier : vérifie le mécanisme utilisé pour transmettre les variables à Ollama.
+
+Après cette vérification, redémarre le service et contrôle qu’Ollama écoute bien sur l’adresse attendue. Assure-toi également qu’un modèle est disponible dans Ollama.
 
 ### Configurer le pare-feu macOS
 
