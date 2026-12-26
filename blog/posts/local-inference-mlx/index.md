@@ -32,7 +32,7 @@ J'ai tout centralisé dans `~/ml-inference`. C'est le répertoire racine où cha
 
 ### Le `.venv` : un environnement basé sur Hermes Agent
 
-Le répertoire `.venv` est créé avec [`uv`](https://github.com/astral-sh/uv), le gestionnaire de paquets Python ultra-rapide. Sa particularité ? Il est basé sur l'interprteur Python fourni par Hermes Agent lui-même (Python 3.14), et non sur un Python système.
+Le répertoire `.venv` est créé avec [`uv`](https://github.com/astral-sh/uv), le gestionnaire de paquets Python ultra-rapide. Sa particularité ? Il est basé sur l'interpréteur Python fourni par Hermes Agent lui-même (Python 3.14), et non sur un Python système.
 
 Chaque outil principal (`vllm-mlx`, `mlx-audio`, `mflux`) est installé dans ce même `.venv`. Le script `upgrade.sh` ne fait qu'une chose :
 
