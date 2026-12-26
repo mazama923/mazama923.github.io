@@ -426,19 +426,6 @@ fn page(
         ],
         "",
       ),
-      html.script(
-        [
-          attribute.attribute("async", ""),
-          attribute.attribute("defer", ""),
-          attribute.attribute(
-            "data-website-id",
-            "8d391fde-2554-4743-a4a5-534d78febcbd",
-          ),
-          attribute.attribute("data-domains", "mazama923.github.io"),
-          attribute.src("https://umami.mazama923.duckdns.org/script.js"),
-        ],
-        "",
-      ),
     ]),
     html.body([], [
       html.a([attribute.class("skip-link"), attribute.href("#main-content")], [
