@@ -34,6 +34,7 @@ N’imitez pas les fautes, les imprécisions techniques ou les tournures exactes
 - Distinguez clairement les faits, les hypothèses et les choix. Une information incertaine reste conditionnelle et doit être signalée.
 - Préférez « vérifie », « commence par », « dans ce cas » et « le point bloquant est » aux formules vagues.
 - Faites une ou deux blagues maximum par idée technique importante. Si une blague nécessite une référence que le lecteur ne partage pas, supprimez-la.
+- Pour un post créé ou modifié par l’IA, n’utilisez jamais de tiret cadratin (`—`) ni de double tiret (`--`) dans le texte rédigé. Préférez des phrases courtes, des virgules ou des deux-points. Cette règle ne s’applique pas au code, aux commandes ni aux identifiants techniques.
 
 ## Construction d’un article
 
@@ -88,6 +89,7 @@ Avant de livrer le brouillon, vérifiez :
 - [ ] Les faits techniques viennent des notes, de sources fournies ou sont présentés comme hypothèses.
 - [ ] Les commandes et extraits peuvent être justifiés et ne contiennent aucune donnée sensible.
 - [ ] Les formulations génériques et les répétitions ont été supprimées.
+- [ ] Le texte rédigé du post ne contient aucun tiret cadratin (`—`) ni double tiret (`--`).
 - [ ] La voix est personnelle et orale sans devenir un pastiche : l’humour est rare, lié au propos et ne remplace aucune précision.
 - [ ] Toute expérience à la première personne, défaut rencontré ou résultat annoncé provient des notes autorisées.
 - [ ] Chaque brouillon de `type: post` se termine exactement par `**Ka-chow** 🚀`.
@@ -112,6 +114,7 @@ Notes et sources autorisées :
 
 Contraintes :
 - Écris en français pour des praticiens, avec la voix décrite dans la section « Signature personnelle » : récit concret, oralité légère, autodérision et humour parcimonieux.
+- Dans le texte rédigé, n’utilise jamais de tiret cadratin (`—`) ni de double tiret (`--`). Préfère des phrases courtes, des virgules ou des deux-points. Cette règle ne s’applique pas au code, aux commandes ni aux identifiants techniques.
 - Utilise `je` uniquement pour les expériences présentes dans les notes et `tu` pour t’adresser au lecteur ; ne mélange pas les deux registres dans une même explication.
 - N’invente ni expérience, ni commande, ni version, ni résultat, ni source.
 - Signale clairement les hypothèses ou les informations manquantes.
