@@ -34,6 +34,7 @@ N’imitez pas les fautes, les imprécisions techniques ou les tournures exactes
 - Distinguez clairement les faits, les hypothèses et les choix. Une information incertaine reste conditionnelle et doit être signalée.
 - Préférez « vérifie », « commence par », « dans ce cas » et « le point bloquant est » aux formules vagues.
 - Faites une ou deux blagues maximum par idée technique importante. Si une blague nécessite une référence que le lecteur ne partage pas, supprimez-la.
+- Pour un post créé ou modifié par l’IA, n’utilisez jamais de tiret cadratin (`—`) ni de double tiret (`--`) dans le texte rédigé. Préférez des phrases courtes, des virgules ou des deux-points. Cette règle ne s’applique pas au code, aux commandes ni aux identifiants techniques.
 
 ## Construction d’un article
 
@@ -44,7 +45,7 @@ Adaptez la structure au sujet, sans appliquer mécaniquement tous les titres. Po
 3. **Le choix.** La solution retenue et la raison de ce choix. Nommez l’alternative écartée seulement si cela éclaire un compromis.
 4. **La mise en œuvre.** Des étapes courtes avec des commandes, configurations ou extraits minimaux.
 5. **La vérification.** Ce qui confirme que le résultat est atteint, avec une commande ou un comportement attendu si disponible.
-6. **Les limites.** Risques, cas non couverts, retour arrière ou prochaine étape quand ils sont pertinents.
+6. **Les limites, si elles comptent.** Mentionnez les risques, cas non couverts, retours arrière ou prochaines étapes uniquement s’ils changent la décision ou l’usage. Omettez cette partie si elle n’apporte rien au lecteur.
 
 Chaque commande doit avoir un but identifiable dans le paragraphe qui la précède ou la suit. N’enchaînez pas des blocs de code sans expliquer ce qu’ils modifient ou ce qu’ils permettent de vérifier.
 
@@ -66,6 +67,7 @@ Cette signature est placée après les limites, la validation ou la conclusion. 
 - Les références culturelles ou les catchphrases reprises mécaniquement d’un article à l’autre, hors signature obligatoire.
 - Les superlatifs et promesses sans preuve : « révolutionnaire », « indispensable », « parfait », « sans effort ».
 - Les listes de trois idées artificiellement symétriques.
+- Les sections passe-partout ajoutées par réflexe, notamment « Limites et bonnes pratiques ». Ne gardez une section de limites, de recommandations ou de conclusion que si elle apporte une information essentielle et spécifique au sujet, sans répéter le reste.
 - Les répétitions de la conclusion dans l’introduction, le corps et la fin.
 - Les conclusions qui résument seulement le texte sans donner une décision, une vérification ou une limite.
 - Les affirmations d’autorité, statistiques, citations, résultats de test ou sources non fournis.
@@ -84,10 +86,11 @@ Cette signature est placée après les limites, la validation ou la conclusion. 
 Avant de livrer le brouillon, vérifiez :
 
 - [ ] Le premier paragraphe expose une situation concrète et son enjeu.
-- [ ] Chaque section apporte une information, une décision ou une action nouvelle.
-- [ ] Les faits techniques viennent des notes, de sources fournies ou sont présentés comme hypothèses.
+- Chaque section apporte une information, une décision ou une action nouvelle, et aucune section passe-partout ne sert à remplir la structure.
+- Les faits techniques viennent des notes, de sources fournies ou sont présentés comme hypothèses.
 - [ ] Les commandes et extraits peuvent être justifiés et ne contiennent aucune donnée sensible.
 - [ ] Les formulations génériques et les répétitions ont été supprimées.
+- [ ] Le texte rédigé du post ne contient aucun tiret cadratin (`—`) ni double tiret (`--`).
 - [ ] La voix est personnelle et orale sans devenir un pastiche : l’humour est rare, lié au propos et ne remplace aucune précision.
 - [ ] Toute expérience à la première personne, défaut rencontré ou résultat annoncé provient des notes autorisées.
 - [ ] Chaque brouillon de `type: post` se termine exactement par `**Ka-chow** 🚀`.
@@ -112,9 +115,11 @@ Notes et sources autorisées :
 
 Contraintes :
 - Écris en français pour des praticiens, avec la voix décrite dans la section « Signature personnelle » : récit concret, oralité légère, autodérision et humour parcimonieux.
+- Dans le texte rédigé, n’utilise jamais de tiret cadratin (`—`) ni de double tiret (`--`). Préfère des phrases courtes, des virgules ou des deux-points. Cette règle ne s’applique pas au code, aux commandes ni aux identifiants techniques.
 - Utilise `je` uniquement pour les expériences présentes dans les notes et `tu` pour t’adresser au lecteur ; ne mélange pas les deux registres dans une même explication.
 - N’invente ni expérience, ni commande, ni version, ni résultat, ni source.
 - Signale clairement les hypothèses ou les informations manquantes.
+- N’ajoute pas de section passe-partout (par exemple « Limites et bonnes pratiques »). Garde uniquement les sections essentielles et spécifiques au sujet, sans répétition.
 - Ne lis aucun fichier hors de drafts/, templates/ et docs/.
 - Pour un diagramme d’architecture, crée un fichier Mermaid `.mmd`, génère un SVG local et référence ce SVG ; n’utilise pas d’ASCII art.
 - Ne modifie pas src/, static/, .github/ ou la configuration.
